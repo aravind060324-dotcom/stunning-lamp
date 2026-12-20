@@ -1,0 +1,41 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "p1",
+      "rating": 1,
+      "title": "Reach me at leak@groww-test.example",
+      "text": "Please call +91 99887 76655 or WhatsApp @trader_joe99 about order ORD-998877.",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "p2",
+      "rating": 2,
+      "title": "KYC",
+      "text": "KYC stuck after uploading documents.",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "p3",
+      "rating": 2,
+      "title": "Payments",
+      "text": "Payment gateway timeout on SIP.",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "p4",
+      "rating": 3,
+      "title": "App",
+      "text": "App lags on portfolio screen.",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "p5",
+      "rating": 1,
+      "title": "Withdraw",
+      "text": "Withdrawal status never updates.",
+      "date": "2026-12-05"
+    }
+  ]
+}

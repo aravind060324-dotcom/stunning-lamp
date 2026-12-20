@@ -1,0 +1,11 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "x1",
+      "stars_only": 5,
+      "body_comment": "Missing canonical columns"
+    }
+  ]
+}

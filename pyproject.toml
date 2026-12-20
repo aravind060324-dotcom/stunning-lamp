@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groww-review-pulse"
+version = "0.0.1"
+description = "Groww Review Pulse Agent — weekly themes, quotes, and actions from public Play reviews"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.0,<3",
+  "PyYAML>=6.0,<7",
+  "jsonschema>=4.0,<5",
+  "tzdata>=2024.1",
+  "httpx>=0.27,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

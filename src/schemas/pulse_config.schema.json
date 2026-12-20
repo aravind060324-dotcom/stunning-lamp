@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://groww.local/schemas/pulse_config.schema.json",
+  "title": "PulseConfig",
+  "description": "config/pulse.yaml surface (architecture §10, EC-CFG-02/03)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["product", "ingest", "themes", "pulse", "deliver"],
+  "properties": {
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "package_id", "locale"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "package_id": { "const": "com.nextbillion.groww" },
+        "locale": { "const": "en_IN" }
+      }
+    },
+    "ingest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["window_weeks"],
+      "properties": {
+        "window_weeks": { "type": "integer", "minimum": 8, "maximum": 12 },
+        "min_reviews": { "type": "integer", "minimum": 1 },
+        "timezone": { "type": "string", "minLength": 1 },
+        "max_text_length": { "type": "integer", "minimum": 100 }
+      }
+    },
+    "themes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["max_cluster"],
+      "properties": {
+        "max_cluster": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "sparse_policy": {
+          "type": "string",
+          "enum": ["allow_fewer", "abort"]
+        },
+        "ban_misc_in_top": { "type": "boolean" }
+      }
+    },
+    "pulse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["top_themes", "quote_count", "action_count", "max_words"],
+      "properties": {
+        "top_themes": { "const": 3 },
+        "quote_count": { "const": 3 },
+        "action_count": { "const": 3 },
+        "max_words": { "type": "integer", "minimum": 1, "maximum": 250 }
+      }
+    },
+    "deliver": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["doc_id", "title", "email_to"],
+      "properties": {
+        "doc_id": { "type": "string" },
+        "title": { "type": "string" },
+        "email_to": { "type": "string" },
+        "mcp": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mode": { "type": "string", "enum": ["http", "stub"] },
+            "url": { "type": "string", "minLength": 1 },
+            "retries": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "timeout_seconds": { "type": "integer", "minimum": 5, "maximum": 300 }
+          }
+        }
+      }
+    }
+  }
+}

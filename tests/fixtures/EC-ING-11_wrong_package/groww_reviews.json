@@ -1,0 +1,13 @@
+{
+  "package_id": "com.other.app",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "w1",
+      "rating": 1,
+      "title": "Wrong app",
+      "text": "This export is not Groww.",
+      "date": "2026-12-01"
+    }
+  ]
+}

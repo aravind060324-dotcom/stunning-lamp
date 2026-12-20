@@ -1,0 +1,13 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "only-one",
+      "rating": 2,
+      "title": "Lonely",
+      "text": "Only one usable review in window.",
+      "date": "2026-12-01"
+    }
+  ]
+}

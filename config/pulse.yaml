@@ -1,0 +1,43 @@
+# Groww Review Pulse Agent — runtime configuration
+# See docs/architecture.md §10 and docs/edgecases.md EC-CFG-*
+
+product:
+  name: Groww
+  package_id: com.nextbillion.groww
+  locale: en_IN
+
+ingest:
+  window_weeks: 10  # must be in 8..12
+  min_reviews: 5    # abort EC-ING-03 if usable corpus thinner
+  timezone: Asia/Kolkata
+  max_text_length: 8000  # store/cluster cap (EC-ING-10)
+
+themes:
+  max_cluster: 5  # hard cap; must be ≤ 5
+  # EC-THM-02: when fewer than pulse.top_themes exist —
+  #   allow_fewer = emit honest 1–2 themes (never invent)
+  #   abort = raise EC-THM-02
+  sparse_policy: allow_fewer
+  ban_misc_in_top: true  # EC-THM-05: avoid Misc/Uncategorized in top 3 when possible
+
+pulse:
+  top_themes: 3
+  quote_count: 3
+  action_count: 3
+  max_words: 250
+
+deliver:
+  # Required before live MCP delivery (EC-CFG-04).
+  # Set doc_id / email_to in config/pulse.local.yaml (gitignored), not here.
+  doc_id: ""
+  title: "Groww Weekly Review Pulse"
+  email_to: ""
+  mcp:
+    # http = Streamable HTTP to reimagined-spoon; stub = unit tests only
+    mode: http
+    # Public Railway URL. In-cluster alternative: http://reimagined-spoon.railway.internal/mcp
+    # Override with PULSE_MCP_URL.
+    url: "https://reimagined-spoon-production.up.railway.app/mcp"
+    retries: 2
+    timeout_seconds: 30
+  # Auth: set MCP_AUTH_TOKEN in the environment (never commit).

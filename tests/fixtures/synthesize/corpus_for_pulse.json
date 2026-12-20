@@ -1,0 +1,88 @@
+{
+  "reviews": [
+    {
+      "id": "k1",
+      "rating": 1,
+      "title": "KYC",
+      "text": "KYC verification keeps failing after Aadhaar upload.",
+      "date": "2026-12-01",
+      "theme_id": "kyc"
+    },
+    {
+      "id": "k2",
+      "rating": 1,
+      "title": "KYC again",
+      "text": "Still stuck on KYC eKYC loop.",
+      "date": "2026-12-02",
+      "theme_id": "kyc"
+    },
+    {
+      "id": "k3",
+      "rating": 2,
+      "title": "Documents",
+      "text": "PAN verification in KYC is broken.",
+      "date": "2026-12-03",
+      "theme_id": "kyc"
+    },
+    {
+      "id": "p1",
+      "rating": 1,
+      "title": "UPI",
+      "text": "UPI payment failed while buying mutual funds.",
+      "date": "2026-12-04",
+      "theme_id": "payments"
+    },
+    {
+      "id": "p2",
+      "rating": 2,
+      "title": "Pay",
+      "text": "Payment gateway timeout on SIP setup.",
+      "date": "2026-12-05",
+      "theme_id": "payments"
+    },
+    {
+      "id": "w1",
+      "rating": 1,
+      "title": "Cash out",
+      "text": "Withdrawal pending for days with no payout update.",
+      "date": "2026-12-06",
+      "theme_id": "withdrawals"
+    },
+    {
+      "id": "w2",
+      "rating": 2,
+      "title": "Redeem",
+      "text": "Bank transfer for withdrawal never completed.",
+      "date": "2026-12-07",
+      "theme_id": "withdrawals"
+    },
+    {
+      "id": "s1",
+      "rating": 3,
+      "title": "Tax PDF",
+      "text": "Cannot download account statement PDF for taxes.",
+      "date": "2026-12-08",
+      "theme_id": "statements"
+    }
+  ],
+  "top_themes": [
+    {
+      "id": "kyc",
+      "label": "KYC",
+      "review_ids": ["k1", "k2", "k3"],
+      "signal": 14.0
+    },
+    {
+      "id": "payments",
+      "label": "Payments",
+      "review_ids": ["p1", "p2"],
+      "signal": 9.0
+    },
+    {
+      "id": "withdrawals",
+      "label": "Withdrawals",
+      "review_ids": ["w1", "w2"],
+      "signal": 8.0
+    }
+  ]
+}

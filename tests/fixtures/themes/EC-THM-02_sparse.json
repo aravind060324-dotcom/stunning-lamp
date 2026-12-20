@@ -1,0 +1,46 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "k1",
+      "rating": 1,
+      "title": "KYC",
+      "text": "KYC verification failed again.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "k2",
+      "rating": 2,
+      "title": "KYC",
+      "text": "Stuck in KYC Aadhaar loop.",
+      "date": "2026-12-02",
+      "theme_id": null
+    },
+    {
+      "id": "k3",
+      "rating": 1,
+      "title": "KYC",
+      "text": "PAN in KYC rejected wrongly.",
+      "date": "2026-12-03",
+      "theme_id": null
+    },
+    {
+      "id": "k4",
+      "rating": 2,
+      "title": "KYC",
+      "text": "eKYC document upload errors.",
+      "date": "2026-12-04",
+      "theme_id": null
+    },
+    {
+      "id": "k5",
+      "rating": 1,
+      "title": "KYC",
+      "text": "KYC still broken after retry.",
+      "date": "2026-12-05",
+      "theme_id": null
+    }
+  ]
+}

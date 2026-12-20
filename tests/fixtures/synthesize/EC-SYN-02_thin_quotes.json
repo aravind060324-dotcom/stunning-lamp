@@ -1,0 +1,48 @@
+{
+  "reviews": [
+    {
+      "id": "a1",
+      "rating": 1,
+      "title": null,
+      "text": "KYC bad",
+      "date": "2026-12-01",
+      "theme_id": "kyc"
+    },
+    {
+      "id": "a2",
+      "rating": 1,
+      "title": null,
+      "text": "Pay fail",
+      "date": "2026-12-02",
+      "theme_id": "payments"
+    },
+    {
+      "id": "a3",
+      "rating": 1,
+      "title": null,
+      "text": "Out slow",
+      "date": "2026-12-03",
+      "theme_id": "withdrawals"
+    }
+  ],
+  "top_themes": [
+    {
+      "id": "kyc",
+      "label": "KYC",
+      "review_ids": ["a1"],
+      "signal": 5.0
+    },
+    {
+      "id": "payments",
+      "label": "Payments",
+      "review_ids": ["a2"],
+      "signal": 4.0
+    },
+    {
+      "id": "withdrawals",
+      "label": "Withdrawals",
+      "review_ids": ["a3"],
+      "signal": 3.0
+    }
+  ]
+}

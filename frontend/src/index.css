@@ -1,0 +1,59 @@
+:root {
+  --ink: #06140f;
+  --ink-soft: #1c3229;
+  --muted: #4a6358;
+  --paper: #f3faf6;
+  --paper-2: #e8f5ee;
+  --line: rgba(11, 31, 23, 0.14);
+  --groww: #00b852;
+  --groww-deep: #008f40;
+  --groww-glow: rgba(0, 184, 82, 0.28);
+  --mint: #b8f0d0;
+  --sand: #d4f2e3;
+  --quote: #0f2c22;
+  --danger-soft: #ffe8e0;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+  --radius: 18px;
+  --shadow: 0 18px 50px rgba(11, 31, 23, 0.08);
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 8% -10%, var(--groww-glow), transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, rgba(184, 240, 208, 0.55), transparent 50%),
+    linear-gradient(180deg, #f7fcf9 0%, var(--paper) 42%, #eef8f2 100%);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--mint);
+  color: var(--ink);
+}

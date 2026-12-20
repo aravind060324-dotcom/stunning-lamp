@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://groww.local/schemas/review.schema.json",
+  "title": "Review",
+  "description": "Canonical review after normalize + PII scrub (architecture §6.1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "rating", "text", "date"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "rating": { "type": "number", "minimum": 1, "maximum": 5 },
+    "title": { "type": ["string", "null"] },
+    "text": { "type": "string" },
+    "date": { "type": "string", "format": "date" },
+    "theme_id": { "type": ["string", "null"] }
+  }
+}

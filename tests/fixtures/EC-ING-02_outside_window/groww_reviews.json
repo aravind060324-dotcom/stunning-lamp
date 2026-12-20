@@ -1,0 +1,20 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "old-a",
+      "rating": 2,
+      "title": "Old A",
+      "text": "Too old for the window.",
+      "date": "2025-06-01"
+    },
+    {
+      "id": "old-b",
+      "rating": 3,
+      "title": "Old B",
+      "text": "Also outside lookback.",
+      "date": "2025-07-15"
+    }
+  ]
+}

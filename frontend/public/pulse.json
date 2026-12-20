@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-13T13:01:34Z",
+  "meta": {
+    "word_count": 133,
+    "max_words": 250
+  },
+  "pulse": {
+    "week_of": "2026-12-07",
+    "product": "Groww",
+    "top_themes": [
+      {
+        "id": "kyc",
+        "label": "KYC",
+        "signal": 14.0,
+        "review_count": 3
+      },
+      {
+        "id": "payments",
+        "label": "Payments",
+        "signal": 9.0,
+        "review_count": 2
+      },
+      {
+        "id": "withdrawals",
+        "label": "Withdrawals",
+        "signal": 8.0,
+        "review_count": 2
+      }
+    ],
+    "quotes": [
+      {
+        "text": "KYC verification keeps failing after Aadhaar upload.",
+        "review_id": "k1",
+        "theme_id": "kyc"
+      },
+      {
+        "text": "UPI payment failed while buying mutual funds.",
+        "review_id": "p1",
+        "theme_id": "payments"
+      },
+      {
+        "text": "Withdrawal pending for days with no payout update.",
+        "review_id": "w1",
+        "theme_id": "withdrawals"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Product: audit Aadhaar/PAN/eKYC failure codes and ship actionable in-app retry copy for the top three blockers.",
+        "theme_id": "kyc"
+      },
+      {
+        "text": "Growth: reduce payment-abandonment by surfacing trusted payment methods first and confirming charge timing before submit.",
+        "theme_id": "payments"
+      },
+      {
+        "text": "Support: create a pending-withdrawal triage macro with bank-ref lookup and standard update cadences.",
+        "theme_id": "withdrawals"
+      }
+    ],
+    "doc_url": null
+  }
+}

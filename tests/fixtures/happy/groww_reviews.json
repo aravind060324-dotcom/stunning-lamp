@@ -1,0 +1,84 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "product": "Groww",
+  "reviews": [
+    {
+      "id": "r1",
+      "rating": 2,
+      "title": "KYC issues",
+      "text": "KYC verification keeps failing for days. Please fix.",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "r2",
+      "rating": 1,
+      "title": "Payments",
+      "text": "UPI payment failed twice while buying mutual funds.",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "r3",
+      "rating": 3,
+      "title": "Withdrawals",
+      "text": "Withdrawal is pending for almost a week with no update.",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "r4",
+      "rating": 2,
+      "title": "Statements",
+      "text": "Cannot download account statement for taxes.",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "r5",
+      "rating": 1,
+      "title": "Onboarding",
+      "text": "Sign up flow is confusing and crashes on OTP.",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "r6",
+      "rating": 4,
+      "title": "Charts",
+      "text": "Stock charts are smooth but watchlist sync is slow.",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "r7",
+      "rating": 2,
+      "title": "Contact",
+      "text": "Support never replies. Email me at user.leak@example.com or call 9876543210.",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "r8",
+      "rating": 5,
+      "title": "Good app",
+      "text": "Overall useful for SIPs and IPO applications.",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "r2",
+      "rating": 1,
+      "title": "Payments again",
+      "text": "UPI payment failed twice while buying mutual funds. Still broken.",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "old1",
+      "rating": 1,
+      "title": "Ancient",
+      "text": "This review is far outside the lookback window.",
+      "date": "2025-01-01"
+    },
+    {
+      "id": "junk1",
+      "rating": 3,
+      "title": "",
+      "text": "",
+      "date": "2026-12-01"
+    }
+  ]
+}

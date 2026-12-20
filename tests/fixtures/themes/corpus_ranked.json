@@ -1,0 +1,70 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "k1",
+      "rating": 1,
+      "title": "KYC",
+      "text": "KYC verification keeps failing after Aadhaar upload.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "k2",
+      "rating": 1,
+      "title": "KYC again",
+      "text": "Still stuck on KYC eKYC loop.",
+      "date": "2026-12-02",
+      "theme_id": null
+    },
+    {
+      "id": "k3",
+      "rating": 2,
+      "title": "Documents",
+      "text": "PAN verification in KYC is broken.",
+      "date": "2026-12-03",
+      "theme_id": null
+    },
+    {
+      "id": "p1",
+      "rating": 1,
+      "title": "UPI",
+      "text": "UPI payment failed while buying mutual funds.",
+      "date": "2026-12-04",
+      "theme_id": null
+    },
+    {
+      "id": "p2",
+      "rating": 2,
+      "title": "Pay",
+      "text": "Payment gateway timeout on SIP setup.",
+      "date": "2026-12-05",
+      "theme_id": null
+    },
+    {
+      "id": "w1",
+      "rating": 3,
+      "title": "Cash out",
+      "text": "Withdrawal pending for days with no payout update.",
+      "date": "2026-12-06",
+      "theme_id": null
+    },
+    {
+      "id": "s1",
+      "rating": 4,
+      "title": "Tax PDF",
+      "text": "Cannot download account statement PDF for taxes.",
+      "date": "2026-12-07",
+      "theme_id": null
+    },
+    {
+      "id": "o1",
+      "rating": 5,
+      "title": "New user",
+      "text": "Sign up OTP onboarding was smooth enough.",
+      "date": "2026-12-08",
+      "theme_id": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "workspace-actions": {
+      "url": "https://REPLACE-WITH-PUBLIC-RAILWAY-HOST/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE-WITH-MCP_AUTH_TOKEN"
+      }
+    }
+  }
+}

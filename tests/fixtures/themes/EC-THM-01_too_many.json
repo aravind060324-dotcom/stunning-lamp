@@ -1,0 +1,78 @@
+{
+  "package_id": "com.nextbillion.groww",
+  "locale": "en_IN",
+  "reviews": [
+    {
+      "id": "a1",
+      "rating": 2,
+      "title": "Onboarding",
+      "text": "Sign up OTP onboarding crashes.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "b1",
+      "rating": 1,
+      "title": "KYC",
+      "text": "KYC Aadhaar verification failed.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "c1",
+      "rating": 1,
+      "title": "Pay",
+      "text": "UPI payment failed at gateway.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "d1",
+      "rating": 2,
+      "title": "Stmt",
+      "text": "Cannot download tax statement PDF.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "e1",
+      "rating": 2,
+      "title": "Withdraw",
+      "text": "Withdrawal payout still pending.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "f1",
+      "rating": 3,
+      "title": "Charts",
+      "text": "Stock charts and watchlist lag badly.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "g1",
+      "rating": 3,
+      "title": "IPO",
+      "text": "IPO allotment status never updates.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "h1",
+      "rating": 2,
+      "title": "MF",
+      "text": "Mutual fund SIP NAV screen errors.",
+      "date": "2026-12-01",
+      "theme_id": null
+    },
+    {
+      "id": "i1",
+      "rating": 1,
+      "title": "Help",
+      "text": "Support chatbot ticket got no response.",
+      "date": "2026-12-01",
+      "theme_id": null
+    }
+  ]
+}

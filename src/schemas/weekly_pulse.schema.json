@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://groww.local/schemas/weekly_pulse.schema.json",
+  "title": "WeeklyPulse",
+  "description": "One-page weekly pulse artifact (architecture §6.3)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "week_of",
+    "product",
+    "top_themes",
+    "quotes",
+    "actions",
+    "body_markdown"
+  ],
+  "properties": {
+    "week_of": { "type": "string", "format": "date" },
+    "product": { "const": "Groww" },
+    "top_themes": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/ThemeSummary" }
+    },
+    "quotes": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/Quote" }
+    },
+    "actions": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/ActionIdea" }
+    },
+    "body_markdown": { "type": "string" },
+    "doc_url": { "type": ["string", "null"] }
+  },
+  "$defs": {
+    "ThemeSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "signal"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "signal": { "type": "number" }
+      }
+    },
+    "Quote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "review_id"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "review_id": { "type": "string", "minLength": 1 },
+        "theme_id": { "type": ["string", "null"] }
+      }
+    },
+    "ActionIdea": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "theme_id": { "type": ["string", "null"] }
+      }
+    }
+  }
+}
